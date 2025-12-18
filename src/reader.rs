@@ -284,7 +284,7 @@ impl NBReader {
                 }
             }
             // nothing matched: wait a little
-            thread::sleep(time::Duration::from_millis(100));
+            thread::sleep(time::Duration::from_millis(10));
         }
     }
 
